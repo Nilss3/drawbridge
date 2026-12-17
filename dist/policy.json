@@ -1,5 +1,5 @@
 {
-  "version": 197,
+  "version": 199,
   "issued_at": "2026-11-17T11:00:00Z",
   "comment": "DEV CHANNEL ONLY. drawbridge 0.2.48 build 73 and herald 0.1.29 (v0.2.8-dev.20): a blocklist change no longer freezes the switches that were on at that moment into the policy. That is why chatbots switched off on the Moto left the Google app exempt until a new policy arrived. Diagnostics keeps its assistant-apps lines.",
   "dns": {
@@ -1052,6 +1052,8 @@
         }
       ],
       "blocked_packages": [
+        "ai.nousresearch.hermes.mobile",
+        "com.nousresearch.hermesagent",
         "ai.app.ai",
         "ai.chat.app",
         "ai.chat.gpt.app",
@@ -1148,6 +1150,8 @@
           "description": "ChatGPT, Claude, Gemini and other chatbots which are able to keep long conversations and have been shown to have harmful addictive effects, and can even entertain suicidal thoughts. Off, this also blocks Google Search (Gemini is built into it) and Copilot in Bing, switches DuckDuckGo to its version without AI and turns off the Google app and with it the phone's assistant. Because other browsers cannot block the AI built into search, every browser except herald is blocked too. This toggle does not include Grok: Grok is always blocked.",
           "default_enabled": true,
           "exempt_packages": [
+            "ai.nousresearch.hermes.mobile",
+            "com.nousresearch.hermesagent",
             "com.openai.chatgpt",
             "com.anthropic.claude",
             "com.google.android.apps.bard",
