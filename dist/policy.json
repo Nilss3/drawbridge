@@ -1,5 +1,5 @@
 {
-  "version": 196,
+  "version": 198,
   "issued_at": "2026-11-17T12:30:00Z",
   "comment": "drawbridge 0.2.49 build 74 and herald 0.1.30 (v0.2.31): the beta catches up with dev 0.2.48 / 0.1.29. drawbridge installs its own updates again, unattended, with a notification when one is waiting and no Play Protect steps on the Update screen. The chatbots switch, off, also blocks Google Search and Copilot in Bing in herald, sends DuckDuckGo to noai.duckduckgo.com, withholds every browser but herald, and suspends the Google app and the Assistant shell. A blocklist update no longer freezes the switches that were on into the policy.",
   "dns": {
@@ -1046,6 +1046,8 @@
         }
       ],
       "blocked_packages": [
+        "ai.nousresearch.hermes.mobile",
+        "com.nousresearch.hermesagent",
         "ai.app.ai",
         "ai.chat.app",
         "ai.chat.gpt.app",
@@ -1133,6 +1135,8 @@
           "description": "ChatGPT, Claude, Gemini and other chatbots which are able to keep long conversations and have been shown to have harmful addictive effects, and can even entertain suicidal thoughts. Off, this also blocks Google Search (Gemini is built into it) and Copilot in Bing, switches DuckDuckGo to its version without AI and turns off the Google app and with it the phone's assistant. Because other browsers cannot block the AI built into search, every browser except herald is blocked too. This toggle does not include Grok: Grok is always blocked.",
           "default_enabled": true,
           "exempt_packages": [
+            "ai.nousresearch.hermes.mobile",
+            "com.nousresearch.hermesagent",
             "com.openai.chatgpt",
             "com.anthropic.claude",
             "com.google.android.apps.bard",
